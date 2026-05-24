@@ -1,3 +1,4 @@
+--Detection of a series of bits '10110'
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 
